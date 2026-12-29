@@ -40,7 +40,6 @@ function Home({ products, loading, error, onRetry, onAddToCart, isAddingToCart }
                   event.currentTarget.style.visibility = 'hidden';
                 }}
               />
-              <span>{heroProduct.title}</span>
             </div>
           ) : (
             <div className="hero-product-placeholder" aria-hidden="true">M</div>

@@ -340,20 +340,6 @@
   object-fit: contain;
 }
 
-.hero-product-main > span {
-  position: absolute;
-  right: 1rem;
-  bottom: 0.65rem;
-  left: 1rem;
-  overflow: hidden;
-  color: #405248;
-  font-size: 0.72rem;
-  font-weight: 700;
-  text-align: center;
-  text-overflow: ellipsis;
-  white-space: nowrap;
-}
-
 .hero-product-placeholder {
   position: relative;
   z-index: 1;
